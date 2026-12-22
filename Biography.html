@@ -5,8 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="Logo.png">
     <title>Biography | Michael Kypreos</title>
-
-    <!-- Embedded CSS -->
     <style>
         :root {
             --primary-color: #0077b5;
@@ -23,87 +21,92 @@
             line-height: 1.6;
         }
 
-        /* Page Selector (Navigation) */
-        nav {
-            background-color: #f5f5f5;
-            padding: 1rem 2rem;
+        header {
             text-align: center;
-            font-size: 1.1em;
+            padding: 2rem 1rem;
+            background: #f5f5f5;
             border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: var(--primary-color);
+        }
+
+        nav {
+            margin: 1rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
         }
 
         nav a {
             color: var(--primary-color);
             text-decoration: none;
             font-weight: bold;
-            margin: 0 1rem;
-            transition: color 0.3s ease;
         }
 
-        nav a:hover {
-            color: #005fa3;
-        }
-
-        /* Hero Section with Banner and Profile Image */
-        .hero-section {
-            position: relative;
-            margin: 0;
-            padding: 0;
-        }
-
-        .hero-section img {
-            width: 100%;
-            border-radius: 15px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-        }
-
-        .profile-overlay {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background: rgba(255, 255, 255, 0.9);
-            padding: 1.5rem;
-            border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-        }
-
-        .profile-overlay img {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            border: 6px solid white;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            object-fit: cover;
-        }
-
-        /* Main Content */
         main {
             padding: 2rem;
             max-width: 1000px;
             margin: auto;
         }
 
-        .section-title {
-            font-size: 1.8em;
-            margin-bottom: 1.5rem;
-            color: var(--text-color);
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero img {
+            border-radius: 50%;
+            border: 6px solid white;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
             border-bottom: 2px solid #ddd;
             padding-bottom: 0.5rem;
-        }
-
-        .content-wrapper {
-            background: #f5f5f5;
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin-top: 1.5rem;
-        }
-
-        .paragraph {
-            font-size: 1.1em;
-            line-height: 1.7;
             margin-bottom: 1rem;
-            color: #444;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+        }
+
+        .research {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .research-item {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .research-item h3 {
+            margin-top: 0;
+        }
+
+        .research-item a {
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9em;
+            color: #888;
+            border-top: 1px solid #ddd;
         }
 
         @media (max-width: 600px) {
@@ -116,42 +119,48 @@
 </head>
 <body>
 
-    <!-- Page Selector (Navigation) -->
+<header>
+    <div class="hero">
+        <img src="Background Milos.jpg" alt="Research Banner" style="width: 100%; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <img src="Profilepicture Milos.jpg" alt="Michael Kypreos" style="width: 160px; height: 160px;">
+    </div>
+    <h1>Michael Kypreos</h1>
     <nav>
         <a href="index.html">← Home / Overview</a>
+        <span>Biography</span>
         <a href="Inspiration.html">Inspiration →</a>
     </nav>
+</header>
 
-    <!-- Hero Section with Banner and Profile Image -->
-    <section class="hero-section">
-        <img src="Background Milos.jpg" alt="Research Banner">
-        <div class="profile-overlay">
-            <img src="Profilepicture Milos.jpg" alt="Michael Kypreos">
-        </div>
+<main>
+    <section>
+        <h2>Biography</h2>
+        <p>I am an independent researcher in philosophy and a chemistry student at Heidelberg University. My philosophical work is currently focused on metaphysics and action theory, with a particular emphasis on developing novel, empirically grounded approaches to both.</p>
+        <p>Rather than building incrementally on established frameworks, my research originates independently. I develop core concepts in isolation to preserve their novelty, engaging with the surrounding academic debate only after the model is fully formed.</p>
+        <p>Both the thought experiment of Kyklopoiesis and the action theory of Kerdotism were conceptualized in this way, originating as standalone ideas prior to entering the academic debate.</p>
+        <p>Ultimately, my goal is to provide radically explicit theories in a field that all too often loses itself in the implicit. To that end, my future work will focus on the further development and expansion of Kerdotism.</p>
     </section>
 
-    <!-- Main Content -->
-    <main>
-        <section class="biography-section">
-            <div class="content-wrapper">
-                <p class="paragraph">
-                    I am an independent researcher in philosophy and a chemistry student at Heidelberg University. My philosophical work is currently focused on metaphysics and action theory, with a particular emphasis on developing novel, empirically grounded approaches to both.
-                </p>
-                
-                <p class="paragraph">
-                    Rather than building incrementally on established frameworks, my research originates independently. I develop core concepts in isolation to preserve their novelty, engaging with the surrounding academic debate only after the model is fully formed.
-                </p>
-                
-                <p class="paragraph">
-                    Both the thought experiment of Kyklopoiesis and the action theory of Kerdotism were conceptualized in this way, originating as standalone ideas prior to entering the academic debate.
-                </p>
-                
-                <p class="paragraph">
-                    Ultimately, my goal is to provide radically explicit theories in a field that all too often loses itself in the implicit. To that end, my future work will focus on the further development and expansion of Kerdotism.
-                </p>
-            </div>
-        </section>
-    </main>
+    <section>
+        <h3>Academic Background</h3>
+        <p><strong>B.Sc. Chemistry</strong> — Heidelberg University (Present; fifth semester)<br>
+        <em>Focus:</em> Simultaneously pursuing a degree in chemistry while establishing an independent publication record in Philosophy. <br>
+        <span style="color: #666; font-style: italic;">Part-time chemist, full-time philosopher (or the other way around, depending on the day).</span></p>
+    </section>
+
+    <section>
+        <h3>Research Focus & Philosophy</h3>
+        <p>My research focus is defined by what genuinely piques my interest. I see little point in committing to just one area of philosophy if I have the freedom to write and publish on ideas across different domains.</p>
+        <p>The elephant in the room is, of course, my background in chemistry. But it's certainly not a distraction - it provides me with an empirical grounding that directly feeds into my work in analytical philosophy.</p>
+        <p>The resulting workload is enormous, but I wouldn't have it any other way. I genuinely enjoy every part of it.</p>
+        <p>Looking back, finding myself published as a sole author this early into my career feels quite overwhelming at times, and it has given me an immense respect for the academic conversation I am fortunate to be part of.</p>
+        <p>Nonetheless, I have no intention of stopping. If anything, I feel invigorated to keep pushing forward in both fields!</p>
+    </section>
+</main>
+
+<footer>
+    <small>Michael Kypreos | Independent Research | Updated: August 2026</small>
+</footer>
 
 </body>
 </html>
