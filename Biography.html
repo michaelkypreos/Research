@@ -2,80 +2,165 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="Logo.png">
     <title>Biography | Michael Kypreos</title>
+    <style>
+        :root {
+            --primary-color: #0077b5;
+            --background: #ffffff;
+            --text-color: #1a1a1a;
+            --accent-color: #eaeaea;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: #f5f5f5;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: var(--primary-color);
+        }
+
+        nav {
+            margin: 1rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero img {
+            border-radius: 50%;
+            border: 6px solid white;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+        }
+
+        .research {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .research-item {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .research-item h3 {
+            margin-top: 0;
+        }
+
+        .research-item a {
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9em;
+            color: #888;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
 </head>
 <body>
 
-<div align="center">
-
-<table width="70%" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td>
-
-  <!-- Header Banner & Profilbild -->
-  <div align="left" style="position: relative; margin-bottom: 50px;">
-    <img src="Background Milos.jpg" width="100%" style="border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);" alt="Research Banner">
-    
-    <div style="margin-top: -85px; margin-left: 30px;">
-      <img src="Profilepicture Milos.jpg" width="160" height="160" style="border-radius: 50%; border: 6px solid #ffffff; background: #ffffff; object-fit: cover; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" alt="Michael Kypreos">
+<header>
+    <div class="hero">
+        <img src="Background Milos.jpg" alt="Research Banner" style="width: 100%; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <img src="Profilepicture Milos.jpg" alt="Michael Kypreos" style="width: 160px; height: 160px;">
     </div>
-  </div>
+    <h1>Michael Kypreos</h1>
+    <nav>
+        <a href="index.html">← Home / Overview</a>
+        <span>Biography</span>
+        <a href="Inspiration.html">Inspiration →</a>
+    </nav>
+</header>
 
-  <h1 align="left" style="font-size: 2.8em; border: none; margin-bottom: 5px; color: #1a1a1a;">Michael Kypreos</h1>
-  <p align="left" style="font-size: 1.25em; font-weight: 400; color: #444; margin-top: 0;">
-    Chemistry Student at Heidelberg University | Independent Author in Philosophy | Empirical Philosophy | Action Theory | Metaphysics
-  </p>
+<main>
+    <section>
+        <h2>Biography</h2>
+        <p>I am an independent researcher in philosophy and a chemistry student at Heidelberg University. My philosophical work is currently focused on metaphysics and action theory, with a particular emphasis on developing novel, empirically grounded approaches to both.</p>
+        <p>Rather than building incrementally on established frameworks, my research originates independently. I develop core concepts in isolation to preserve their novelty, engaging with the surrounding academic debate only after the model is fully formed.</p>
+        <p>Both the thought experiment of Kyklopoiesis and the action theory of Kerdotism were conceptualized in this way, originating as standalone ideas prior to entering the academic debate.</p>
+        <p>Ultimately, my goal is to provide radically explicit theories in a field that all too often loses itself in the implicit. To that end, my future work will focus on the further development and expansion of Kerdotism.</p>
+    </section>
 
- <p align="left" style="font-size: 1.1em; margin-top: 20px;">
-  <a href="index.html" style="color: #0077b5; text-decoration: none; font-weight: bold; margin-right: 20px;">← Home / Overview</a>
-  <span style="color: #1a1a1a; font-weight: bold; margin-right: 20px;">Biography</span>
-  <a href="Inspiration.html" style="color: #0077b5; text-decoration: none; font-weight: bold;">Inspiration →</a>
-</p>
+    <section>
+        <h3>Academic Background</h3>
+        <p><strong>B.Sc. Chemistry</strong> — Heidelberg University (Present; fifth semester)<br>
+        <em>Focus:</em> Simultaneously pursuing a degree in chemistry while establishing an independent publication record in Philosophy. <br>
+        <span style="color: #666; font-style: italic;">Part-time chemist, full-time philosopher (or the other way around, depending on the day).</span></p>
+    </section>
 
+    <section>
+        <h3>Research Focus & Philosophy</h3>
+        <p>My research focus is defined by what genuinely piques my interest. I see little point in committing to just one area of philosophy if I have the freedom to write and publish on ideas across different domains.</p>
+        <p>The elephant in the room is, of course, my background in chemistry. But it's certainly not a distraction - it provides me with an empirical grounding that directly feeds into my work in analytical philosophy.</p>
+        <p>The resulting workload is enormous, but I wouldn't have it any other way. I genuinely enjoy every part of it.</p>
+        <p>Looking back, finding myself published as a sole author this early into my career feels quite overwhelming at times, and it has given me an immense respect for the academic conversation I am fortunate to be part of.</p>
+        <p>Nonetheless, I have no intention of stopping. If anything, I feel invigorated to keep pushing forward in both fields!</p>
+    </section>
+</main>
 
-
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <!-- Main Content: Detailed Biography -->
-  <h2 align="left" style="font-size: 1.9em; color: #1a1a1a;">Biography</h2>
-  
-  <p align="left" style="font-size: 1.15em; line-height: 1.7; color: #444;">
-   I am an independent researcher in philosophy and a chemistry student at Heidelberg University. My philosophical work is currently focused on metaphysics and action theory, with a particular emphasis on developing novel, empirically grounded approaches to both.
-   Rather than building incrementally on established frameworks, my research originates independently. I develop core concepts in isolation to preserve their novelty, engaging with the surrounding academic debate only after the model is fully formed.
-   Both the thought experiment of Kyklopoiesis and the action theory of Kerdotism were conceptualized in this way, originating as standalone ideas prior to entering the academic debate.
-   Ultimately, my goal is to provide radically explicit theories in a field that all too often loses itself in the implicit. To that end, my future work will focus on the further development and expansion of Kerdotism.
-
-     </p> 
-  <h3 align="left" style="font-size: 1.4em; color: #333; margin-top: 30px;">Academic Background</h3>
-  <p align="left" style="font-size: 1.1em; line-height: 1.6; color: #444;">
-    <strong>B.Sc. Chemistry</strong> — Heidelberg University (Present; fifth semester)<br>
-    <em>Focus:</em> Simultaneously pursuing a degree in chemistry while establishing an independent publication record in Philosophy. 
-      <br>
-     <span style="color: #666; font-style: italic;">Part-time chemist, full-time philosopher (or the other way around, depending on the day).</span>
-  </p>
-
-  <h3 align="left" style="font-size: 1.4em; color: #333; margin-top: 30px;">Research Focus & Philosophy</h3>
-  <p align="left" style="font-size: 1.1em; line-height: 1.7; color: #444;">
-My research focus is defined by what genuinely piques my interest. I see little point in committing to just one area of philosophy if I have the freedom to write and publish on ideas across different domains.
-The elephant in the room is, of course, my background in chemistry. But its certainly not a distraction, it provides me with an empirical grounding that directly feeds into my work in analytical philosophy.
-The resulting workload is enormous, but I wouldn't have it any other way. I genuinely enjoy every part of it.
-Looking back, finding myself published as a sole author this early into my career feels quite overwhelming at times, and it has given me an immense respect for the academic conversation I am fortunate to be part of.
-Nonetheless, I have no intention of stopping. If anything, I feel invigorated to keep pushing forward in both fields!
-  </p>
-
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <!-- Footer -->
-  <p align="center" style="margin-top: 50px;">
-    <small style="color: #888;">Michael Kypreos | Independent Research | Updated: August 2026</small>
-  </p>
-
-</td>
-</tr>
-</table>
-
-</div>
+<footer>
+    <small>Michael Kypreos | Independent Research | Updated: August 2026</small>
+</footer>
 
 </body>
 </html>
