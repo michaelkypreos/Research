@@ -2,91 +2,170 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="Logo.png">
     <title>Inspiration & Origins | Michael Kypreos</title>
+    <style>
+        :root {
+            --primary-color: #0077b5;
+            --background: #ffffff;
+            --text-color: #1a1a1a;
+            --accent-color: #eaeaea;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: #f5f5f5;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: var(--primary-color);
+        }
+
+        nav {
+            margin: 1rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero img {
+            border-radius: 50%;
+            border: 6px solid white;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section h3 {
+            margin-top: 0;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+        }
+
+        .research {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .research-item {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .research-item h3 {
+            margin-top: 0;
+        }
+
+        .research-item a {
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9em;
+            color: #888;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
 </head>
 <body>
 
-<div align="center">
-
-<table width="70%" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td>
-
-  <!-- Header Banner & Profilbild -->
-  <div align="left" style="position: relative; margin-bottom: 50px;">
-    <img src="Schloss Background 2.jpg" width="100%" style="border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);" alt="Research Banner">
-    
-    <div style="margin-top: -85px; margin-left: 30px;">
-      <img src="Profilbild unter Laterne2.jpg" width="160" height="160" style="border-radius: 50%; border: 6px solid #ffffff; background: #ffffff; object-fit: cover; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" alt="Michael Kypreos">
+<header>
+    <div class="hero">
+        <img src="Schloss Background 2.jpg" alt="Research Banner" style="width: 100%; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <img src="Profilbild unter Laterne2.jpg" alt="Michael Kypreos" style="width: 160px; height: 160px;">
     </div>
-  </div>
+    <h1>Michael Kypreos</h1>
+    <nav>
+        <a href="index.html">← Home / Overview</a>
+        <a href="Biography.html">Biography →</a>
+        <span>Inspiration</span>
+    </nav>
+</header>
 
-  <h1 align="left" style="font-size: 2.8em; border: none; margin-bottom: 5px; color: #1a1a1a;">Michael Kypreos</h1>
-  <p align="left" style="font-size: 1.25em; font-weight: 400; color: #444; margin-top: 0;">
-    Chemistry Student at Heidelberg University | Independent Author in Philosophy | Empirical Philosophy | Action Theory | Metaphysics |
-  </p>
+<main>
+    <section>
+        <h2>Inspiration & Theoretical Origins</h2>
+        <p>Academic papers present the finished product of countless hours of painstaking work. However, the initial conceptualization rarely begins within those formal bounds. This page offers a look behind the scenes at the sparks, intuition, and questions that led to the development of my theoretical frameworks prior to contextualizing them within the academic debate.</p>
+    </section>
 
-  <!-- Navigationsleiste -->
-  <p align="left" style="font-size: 1.1em; margin-top: 20px;">
-    <a href="index.html" style="color: #0077b5; text-decoration: none; font-weight: bold; margin-right: 20px;">← Home / Overview</a>
-    <a href="Biography.html" style="color: #0077b5; text-decoration: none; font-weight: bold; margin-right: 20px;">Biography →</a>
-    <span style="color: #1a1a1a; font-weight: bold;">Inspiration</span>
-  </p>
-    
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 30px 0;">
+    <section>
+        <h3>Behind Kerdotism: A Gain-Based Theory of Agency</h3>
+        <p>Kerdotism was conceived in a rather unusual way. I had conceptualized its foundational gain-loss architecture around three years before publication, at the age of 16 during my final years of high school.</p>
+        <p>At this point, the theory resembled Utilitarianism in many respects. Further "work" on Kerdotism did not commence until June 2025, during my inorganic chemistry laboratory practical.</p>
+        <p>I was discussing literature with a friend when we brought up Friedrich Nietzsche’s Beyond Good and Evil, which I had recently read. I began to complain about a specific quote: "All action is will to power."</p>
+        <p>The quote frustrated me because it oversimplified action. In response, I proposed an alternative framework based on the gain-loss concept I had conceptualized two years prior.</p>
+        <p>As the following weeks and exams passed and I took a vacation to my home island of Milos, I was eager to continue developing my theory. The principle of teleological necessity soon followed (dubbed "the principle of purpose" at the time), and with it came the remaining principles and postulates—mostly jotted down in my phone's notes app.</p>
+        <p>By the time I returned to Heidelberg in September, the foundation of Kerdotism stood firm. However, the connection to entropy was still missing entirely. As my third semester of undergraduate chemistry studies began, I put the theory aside.</p>
+        <p>It seemed impossible for someone of my academic standing to publish a theoretical framework of action. Considering it a waste of time, I shifted my focus back to my laboratory duties. Around my 19th birthday, on November 16, 2025, I picked the project back up.</p>
+        <p>Chemistry was certainly not boring, but I longed for an intellectual distraction now and then. I began drafting early renditions of the manuscript that eventually became "From Negentropy to Norms – A Gain-Based Theory of Agency: Kerdotism."</p>
+        <p>It was rough and far from high quality, but for the first time, I brought the concepts together on paper and established the missing link between the axioms and entropy.</p>
+        <p>Writing continued for months and cost me two very important exams. But ultimately, on May 1, 2026, Kerdotism was published in Integrative Psychological and Behavioral Science.</p>
+    </section>
 
-  <!-- Main Content: Inspiration & Origins -->
-  <h2 align="left" style="font-size: 1.9em; color: #1a1a1a;">Inspiration & Theoretical Origins</h2>
-  
-  <p align="left" style="font-size: 1.15em; line-height: 1.7; color: #444;">
-    Academic papers present the finished product of countless hours of painstaking work. However, the initial conceptualization rarely begins within those formal bounds. This page offers a look behind the scenes at the sparks, intuition, and questions that led to the development of my theoretical frameworks prior to contextualizing them within the academic debate.
-  </p>
+    <section>
+        <h3>Behind Kyklopoiesis: Deterministic Closure under Stochastic Influence</h3>
+        <p><em>On the minimal informational framework of the Kyklos.</em></p>
+        <p>---</p>
+    </section>
+</main>
 
-  <hr style="height: 1px; background-color: #f0f0f0; border: none; margin: 35px 0;">
-
-  <!-- Entry 1: Kerdotism -->
-  <h3 align="left" style="font-size: 1.4em; color: #333;">Behind Kerdotism: A Gain-Based Theory of Agency</h3>
-  <p align="left" style="font-size: 1.05em; color: #666; font-style: italic;">
-
-  </p>
-  <p align="left" style="font-size: 1.1em; line-height: 1.7; color: #444;">
-Kerdotism was conceived in a rather unusual way. I had conceptualized its foundational gain-loss architecture around three years before publication, at the age of 16 during my final years of high school.
-At this point, the theory resembled Utilitarianism in many respects. Further "work" on Kerdotism did not commence until June 2025, during my inorganic chemistry laboratory practical.
-I was discussing literature with a friend when we brought up Friedrich Nietzsche’s Beyond Good and Evil, which I had recently read. I began to complain about a specific quote: "All action is will to power."
-The quote frustrated me because it oversimplified action. In response, I proposed an alternative framework based on the gain-loss concept I had conceptualized two years prior.
-As the following weeks and exams passed and I took a vacation to my home island of Milos, I was eager to continue developing my theory.
-The principle of teleological necessity soon followed (dubbed "the principle of purpose" at the time), and with it came the remaining principles and postulates—mostly jotted down in my phone's notes app.
-By the time I returned to Heidelberg in September, the foundation of Kerdotism stood firm. However, the connection to entropy was still missing entirely. As my third semester of undergraduate chemistry studies began, I put the theory aside.
-It seemed impossible for someone of my academic standing to publish a theoretical framework of action. Considering it a waste of time, I shifted my focus back to my laboratory duties. Around my 19th birthday, on November 16, 2025, I picked the project back up.
-Chemistry was certainly not boring, but I longed for an intellectual distraction now and then. I began drafting early renditions of the manuscript that eventually became "From Negentropy to Norms – A Gain-Based Theory of Agency: Kerdotism."
-It was rough and far from high quality, but for the first time, I brought the concepts together on paper and established the missing link between the axioms and entropy.
-Writing continued for months and cost me two very important exams. But ultimately, on May 1, 2026, Kerdotism was published in Integrative Psychological and Behavioral Science.
-  </p>
-
-  <hr style="height: 1px; background-color: #f0f0f0; border: none; margin: 35px 0;">
-
-  <!-- Entry 2: Kyklopoiesis -->
-  <h3 align="left" style="font-size: 1.4em; color: #333;">Behind Kyklopoiesis: Deterministic Closure under Stochastic Influence</h3>
-  <p align="left" style="font-size: 1.05em; color: #666; font-style: italic;">
-    On the minimal informational framework of the Kyklos.
-  </p>
-  <p align="left" style="font-size: 1.1em; line-height: 1.7; color: #444;">
-    ---
-  </p>
-
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <!-- Footer -->
-  <p align="center" style="margin-top: 50px;">
-    <small style="color: #888;">Michael Kypreos | Independent Research | Updated: August 2026</small>
-  </p>
-
-</td>
-</tr>
-</table>
-
-</div>
+<footer>
+    <small>Michael Kypreos | Independent Research | Updated: August 2026</small>
+</footer>
 
 </body>
 </html>
