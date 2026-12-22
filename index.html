@@ -2,117 +2,179 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="Logo.png">
     <title>Michael Kypreos</title>
+    <style>
+        :root {
+            --primary-color: #0077b5;
+            --background: #ffffff;
+            --text-color: #1a1a1a;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: #f5f5f5;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: var(--primary-color);
+        }
+
+        nav {
+            margin: 1rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .main-content {
+            padding: 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero img {
+            border-radius: 50%;
+            border: 6px solid white;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+        }
+
+        .research {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .research-item {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .research-item h3 {
+            margin-top: 0;
+        }
+
+        .research-item a {
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
 </head>
 <body>
 
-<div align="center">
-
-<table width="70%" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td>
-
-  <div align="left" style="position: relative; margin-bottom: 50px;">
-    <img src="Lab-Background cropped 2 04.2026.jpg" width="100%" style="border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);" alt="Research Banner">
-    
-    <div style="margin-top: -85px; margin-left: 30px;">
-      <img src="Profilbild 04.2026.jpg" width="160" height="160" style="border-radius: 50%; border: 6px solid #ffffff; background: #ffffff; object-fit: cover; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" alt="Michael Kypreos">
+<header>
+    <div class="hero">
+        <img src="Lab-Background cropped 2 04.2026.jpg" alt="Research Banner" style="width: 100%; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <img src="Profilbild 04.2026.jpg" alt="Michael Kypreos" style="width: 160px; height: 160px;">
     </div>
-  </div>
+    <h1>Michael Kypreos</h1>
+    <p>Chemistry Student at Heidelberg University | Independent Author in Philosophy | Empirical Philosophy | Action Theory | Metaphysics</p>
+    <nav>
+        <span>Home / Overview</span>
+        <a href="Biography.html">Biography →</a>
+        <a href="Inspiration.html">Inspiration →</a>
+    </nav>
+</header>
 
-  <h1 align="left" style="font-size: 2.8em; border: none; margin-bottom: 5px; color: #1a1a1a;">Michael Kypreos</h1>
-  <p align="left" style="font-size: 1.25em; font-weight: 400; color: #444; margin-top: 0;">
-    Chemistry Student at Heidelberg University | Independent Author in Philosophy | Empirical Philosophy | Action Theory | Metaphysics |
-  </p>
+<main class="main-content">
+    <section>
+        <h2>About</h2>
+        <p>I am an independent philosophy researcher and chemistry student at Heidelberg University. My focus lies in metaphysics and action theory, particularly in building empirically grounded models.</p>
+        <p>Location: Heidelberg, Germany<br>Contact: <a href="mailto:contact@michaelkypreos.com">contact@michaelkypreos.com</a></p>
+        <div class="social-icons">
+            <a href="https://orcid.org/0009-0000-1361-3728"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+            <a href="https://www.researchgate.net/profile/Michael-Kypreos?ev=hdr_xprf"><img src="https://img.shields.io/badge/ResearchGate-00ccbb?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
+            <a href="DEIN_ARXIV_LINK"><img src="https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
+            <a href="https://philpeople.org/profiles/michael-kypreos"><img src="https://img.shields.io/badge/PhilArchive-333333?style=for-the-badge&logo=buffer&logoColor=white" alt="PhilArchive"></a>
+            <a href="https://www.linkedin.com/in/michael-kypreos-07b3b028a/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+            <a href="DEIN_LINK_ZU_ESSAYS"><img src="https://img.shields.io/badge/Essays-C5A059?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Essays"></a>
+        </div>
+    </section>
 
-<p align="left" style="font-size: 1.1em; margin-top: 20px;">
-  <span style="color: #1a1a1a; font-weight: bold; margin-right: 20px;">Home / Overview</span>
-  <a href="Biography.html" style="color: #0077b5; text-decoration: none; font-weight: bold; margin-right: 20px;">Biography →</a>
-  <a href="Inspiration.html" style="color: #0077b5; text-decoration: none; font-weight: bold;">Inspiration →</a>
-</p>
-    
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 30px 0;">
+    <section>
+        <h2>Featured Research</h2>
+        <div class="research">
+            <div class="research-item">
+                <h3>From Negentropy to Norms – A Gain-Based Theory of Agency: Kerdotism</h3>
+                <p><strong>Journal:</strong> Integrative Psychological and Behavioral Science<br><strong>Status:</strong> Published [01.05.2026] ; Accepted without revision</p>
+                <p><strong>Access:</strong> <a href="https://doi.org/10.1007/s12124-026-10001-8">Official DOI</a> | <a href="https://rdcu.be/fgrCb">Full PDF Version</a></p>
+            </div>
+            <div class="research-item">
+                <h3>Kyklopoiesis: On Deterministic Closure under Stochastic Influence</h3>
+                <p><strong>Status:</strong> Preprint published [12.08.2026] ; Under review at Journal for General Philosophy of Science</p>
+                <p><strong>Access:</strong> <a href="https://doi.org/10.13140/RG.2.2.27991.64161/1">Official Preprint DOI</a> | <a href="https://philpapers.org/rec/KYPKOD">Philarchive Version</a></p>
+            </div>
+            <div class="research-item">
+                <h3>The Normative Regularity of Action: The Thermodynamic Ethics of Kerdotism</h3>
+                <p><strong>Status:</strong> Current project</p>
+            </div>
+        </div>
+    </section>
 
-  <p align="left" style="font-size: 1.1em; line-height: 1.6; color: #333;">
-    <strong> Published Independent Researcher | Chemistry Student at Heidelberg University </strong><br>
-    Location: Heidelberg, Germany<br>
-    Contact: <a href="mailto:contact@michaelkypreos.com" style="color: #0077b5; text-decoration: none;">contact@michaelkypreos.com</a>
-  </p>
+    <section>
+        <h2>Skills & Expertise</h2>
+        <p>Action Theory • Metaphysics • Analytical Philosophy</p>
+    </section>
+</main>
 
-  <p align="left" style="margin-top: 20px;">
-    <a href="https://orcid.org/0009-0000-1361-3728"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a><a href="https://www.researchgate.net/profile/Michael-Kypreos?ev=hdr_xprf"><img src="https://img.shields.io/badge/ResearchGate-00ccbb?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a><a href="DEIN_ARXIV_LINK"><img src="https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a><a href="https://philpeople.org/profiles/michael-kypreos"><img src="https://img.shields.io/badge/PhilArchive-333333?style=for-the-badge&logo=buffer&logoColor=white" alt="PhilArchive"></a><a href="https://www.linkedin.com/in/michael-kypreos-07b3b028a/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a><a href="DEIN_LINK_ZU_ESSAYS"><img src="https://img.shields.io/badge/Essays-C5A059?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Essays"></a>
-  </p>
-
-
-
-    
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <h2 align="left" style="font-size: 1.9em; color: #1a1a1a;">About</h2>
-  <p align="left" style="font-size: 1.15em; line-height: 1.7; color: #444;">
-    I am an independent philosophy researcher and chemistry student at Heidelberg University. My focus lies in metaphysics and action theory, particularly in building empirically grounded models.
-Instead of building on existing literature from the start, I develop core concepts independently. Working in isolation helps preserve their original structure. I only engage with the broader academic debate once a framework is fully formed.
-Both Kyklopoiesis and Kerdotism followed this process. My aim is to offer explicit, fully specified theories in a discipline that frequently relies on the implicit. Moving forward, my primary focus will be expanding Kerdotism.
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <h2 align="left" style="font-size: 1.9em; color: #1a1a1a;">Featured Research</h2>
-
-  <h3 align="left" style="font-size: 1.4em; color: #333;">From Negentropy to Norms – A Gain-Based Theory of Agency: Kerdotism</h3>
-  <p align="left" style="font-size: 1.1em; color: #555;">
-    <strong>Journal:</strong> Integrative Psychological and Behavioral Science<br>
-    <strong>Status:</strong> <span style="color: #28a745; font-weight: bold;">Published [01.05.2026] ; Accepted without revision</span>
-  </p>
-  <p align="left" style="font-size: 1.1em; font-style: italic; color: #666; padding-left: 15px; border-left: 3px solid #eee;">
-    Abstract: This paper proposes a vertically integrated framework of agency that connects thermodynamic constraints on living systems with agent-level evaluation and higher-order normative phenomena. Starting from the constraint that biological systems must maintain their organization under entropic pressure, we introduce a Principle of Teleological Necessity that models action as systematically oriented toward an antecedent end. On this basis, we develop an evaluative calculus that treats value and norm-guided behavior in terms of perceived gain and loss. The framework distinguishes five axiological dimensions and specifies how inhomogeneous trade-offs can be represented within a common evaluative medium.
-  </p>
-  <p align="left" style="margin-top: 15px;">
-    <strong>Access:</strong> <a href="https://doi.org/10.1007/s12124-026-10001-8" style="color: #0077b5; text-decoration: none;">Official DOI</a> | <a href="https://rdcu.be/fgrCb" style="color: #0077b5; text-decoration: none;">Full PDF Version</a>
-  </p>
-
-  <hr style="height: 1px; background-color: #f0f0f0; border: none; margin: 35px 0;">
-
-  <h3 align="left" style="font-size: 1.4em; color: #333;">Kyklopoiesis: On Deterministic Closure under Stochastic Influence</h3>
-  <p align="left" style="font-size: 1.1em; color: #555;"> 
-    <strong>Status:</strong> <span style="color: #28a745; font-weight: bold;">Preprint published [12.08.2026] ; Under review at Journal for General Philosophy of Science</span>
-  </p>
-    <p align="left" style="font-size: 1.1em; font-style: italic; color: #666; padding-left: 15px; border-left: 3px solid #eee;">
-    Kyklopoiesis is a metaphysical thought experiment that develops a minimal informational framework for discussing deterministic closure under stochastic injection. I introduce an informational branching-tree picture that distinguishes logical states, which propagate deterministically, from original states, which inject stochastically generated information into subsequent propagation. This motivates two paired processes: Stochastogenesis (the generation of stochastic states) and Determinogenesis (the generation of original states), unified under the Kyklos as a circular erasure and regeneration of information. To clarify how deterministic macroscopic descriptions can remain robust under continued stochastic injection, I appeal to the law of large numbers as a scale-dependent concentration mechanism. For suitably aggregated observables, stochastic injections canbecome negligible at the descriptive level even when they remain irreducible microscopically. The resulting vocabulary is used to articulate two limitations of mathematical representation (logical and stochastic), to clarify how macroscopic regularity can coexist with irreducible microscopic indeterminacy, and to compare interpretative options ranging from pure stochasticity to canonical duality.
-  </p>
- <p align="left" style="margin-top: 15px;">
-    <strong>Access:</strong> <a href="https://doi.org/10.13140/RG.2.2.27991.64161/1" style="color: #0077b5; text-decoration: none;">Official Preprint DOI</a> | <a href="https://philpapers.org/rec/KYPKOD" style="color: #0077b5; text-decoration: none;">Philarchive Version</a>
-  </p>
-
-     <hr style="height: 1px; background-color: #f0f0f0; border: none; margin: 35px 0;">
-    
-    <h3 align="left" style="font-size: 1.4em; color: #333;"> The Normative Regularity of Action: The Thermodynamic Ethics of Kerdotism</h3>
-  <p align="left" style="font-size: 1.1em; color: #555;"> 
-    <strong>Status:</strong> <span style="color: #28a745; font-weight: bold;">Current project </span>
-  </p>
-    <p align="left" style="font-size: 1.1em; font-style: italic; color: #666; padding-left: 15px; border-left: 3px solid #eee;">
-    Abstract: ---
-  </p>
- <p align="left" style="margin-top: 15px;">
-  </p>
-
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <h2 align="left" style="font-size: 1.9em; color: #1a1a1a;">Skills & Expertise</h2>
-  <p align="left" style="font-size: 1.15em; color: #444; letter-spacing: 0.5px;">
-     Action Theory • Metaphysics • Analytical Philosophy
-  </p>
-
-  <hr style="height: 2px; background-color: #eaeaea; border: none; margin: 40px 0;">
-
-  <p align="center" style="margin-top: 50px;">
-    <small style="color: #888;">Michael Kypreos | Independent Research | Updated: December 2026</small>
-  </p>
-
-</td>
-</tr>
-</table>
-
-</div>
+<footer>
+    <small>Michael Kypreos | Independent Research | Updated: December 2026</small>
+</footer>
 
 </body>
 </html>
