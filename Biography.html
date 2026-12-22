@@ -23,40 +23,63 @@
             line-height: 1.6;
         }
 
-        header {
-            text-align: center;
-            padding: 2rem 1rem;
-            background: #f5f5f5;
-            border-bottom: 1px solid #ddd;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.8em;
-            color: var(--primary-color);
-        }
-
+        /* Page Selector (Navigation) */
         nav {
-            margin: 1rem 0;
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
+            background-color: #f5f5f5;
+            padding: 1rem 2rem;
+            text-align: center;
+            font-size: 1.1em;
+            border-bottom: 1px solid #ddd;
         }
 
         nav a {
             color: var(--primary-color);
             text-decoration: none;
             font-weight: bold;
+            margin: 0 1rem;
+            transition: color 0.3s ease;
         }
 
+        nav a:hover {
+            color: #005fa3;
+        }
+
+        /* Hero Section with Banner and Profile Image */
+        .hero-section {
+            position: relative;
+            margin: 0;
+            padding: 0;
+        }
+
+        .hero-section img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .profile-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-overlay img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 6px solid white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            object-fit: cover;
+        }
+
+        /* Main Content */
         main {
             padding: 2rem;
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        .biography-section {
-            padding: 2rem 1rem;
             max-width: 1000px;
             margin: auto;
         }
@@ -67,64 +90,6 @@
             color: var(--text-color);
             border-bottom: 2px solid #ddd;
             padding-bottom: 0.5rem;
-        }
-
-        .profile-card {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-            background: #f9f9f9;
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-
-        .profile-image {
-            flex: 0 0 auto;
-        }
-
-        .profile-image img {
-            border-radius: 50%;
-            border: 6px solid white;
-            background: white;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            object-fit: cover;
-            width: 160px;
-            height: 160px;
-        }
-
-        .profile-info {
-            flex: 1;
-        }
-
-        .name {
-            font-size: 2.8em;
-            margin: 0;
-            color: var(--text-color);
-        }
-
-        .title {
-            font-size: 1.25em;
-            font-weight: 400;
-            color: #444;
-            margin-top: 0.5rem;
-        }
-
-        .navigation-links {
-            margin-bottom: 1.5rem;
-        }
-
-        .nav-link {
-            color: var(--primary-color);
-            text-decoration: none;
-            font-weight: bold;
-            margin-right: 1rem;
-            transition: color 0.3s ease;
-        }
-
-        .nav-link:hover {
-            color: #005fa3;
         }
 
         .content-wrapper {
@@ -151,45 +116,42 @@
 </head>
 <body>
 
-<header>
-    <h1>Michael Kypreos</h1>
+    <!-- Page Selector (Navigation) -->
     <nav>
-        <a href="index.html" class="nav-link">← Home / Overview</a>
-        <a href="Inspiration.html" class="nav-link">Inspiration →</a>
+        <a href="index.html">← Home / Overview</a>
+        <a href="Inspiration.html">Inspiration →</a>
     </nav>
-</header>
 
-<main>
-    <section class="biography-section">
-        <div class="profile-card">
-            <div class="profile-image">
-                <img src="Profilepicture Milos.jpg" alt="Michael Kypreos">
-            </div>
-            <div class="profile-info">
-                <h1 class="name">Michael Kypreos</h1>
-                <p class="title">Chemistry Student at Heidelberg University | Independent Author in Philosophy</p>
-            </div>
-        </div>
-
-        <div class="content-wrapper">
-            <p class="paragraph">
-                I am an independent researcher in philosophy and a chemistry student at Heidelberg University. My philosophical work is currently focused on metaphysics and action theory, with a particular emphasis on developing novel, empirically grounded approaches to both.
-            </p>
-            
-            <p class="paragraph">
-                Rather than building incrementally on established frameworks, my research originates independently. I develop core concepts in isolation to preserve their novelty, engaging with the surrounding academic debate only after the model is fully formed.
-            </p>
-            
-            <p class="paragraph">
-                Both the thought experiment of Kyklopoiesis and the action theory of Kerdotism were conceptualized in this way, originating as standalone ideas prior to entering the academic debate.
-            </p>
-            
-            <p class="paragraph">
-                Ultimately, my goal is to provide radically explicit theories in a field that all too often loses itself in the implicit. To that end, my future work will focus on the further development and expansion of Kerdotism.
-            </p>
+    <!-- Hero Section with Banner and Profile Image -->
+    <section class="hero-section">
+        <img src="Schloss Background 2.jpg" alt="Research Banner">
+        <div class="profile-overlay">
+            <img src="Profilbild unter Laterne2.jpg" alt="Michael Kypreos">
         </div>
     </section>
-</main>
+
+    <!-- Main Content -->
+    <main>
+        <section class="biography-section">
+            <div class="content-wrapper">
+                <p class="paragraph">
+                    I am an independent researcher in philosophy and a chemistry student at Heidelberg University. My philosophical work is currently focused on metaphysics and action theory, with a particular emphasis on developing novel, empirically grounded approaches to both.
+                </p>
+                
+                <p class="paragraph">
+                    Rather than building incrementally on established frameworks, my research originates independently. I develop core concepts in isolation to preserve their novelty, engaging with the surrounding academic debate only after the model is fully formed.
+                </p>
+                
+                <p class="paragraph">
+                    Both the thought experiment of Kyklopoiesis and the action theory of Kerdotism were conceptualized in this way, originating as standalone ideas prior to entering the academic debate.
+                </p>
+                
+                <p class="paragraph">
+                    Ultimately, my goal is to provide radically explicit theories in a field that all too often loses itself in the implicit. To that end, my future work will focus on the further development and expansion of Kerdotism.
+                </p>
+            </div>
+        </section>
+    </main>
 
 </body>
 </html>
